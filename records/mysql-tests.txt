@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: cn.shiye.books.MarketTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.842 s -- in cn.shiye.books.MarketTest

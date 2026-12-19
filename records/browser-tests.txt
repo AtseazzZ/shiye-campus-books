@@ -1,0 +1,7 @@
+PASS mobile: required fields, invalid price, compressed cover, publication, own listing, reload and image readback
+PASS switch buyer, reserve, check personal list and competing buyer, filter unavailable
+PASS keep then cancel, history after reload, another buyer re-reserves, old order unchanged
+[ 13.8, 18, 19, 21, 23.5, 25 ]
+PASS no results, reset, pagination and ascending sort
+PASS no uncaught browser errors or failed responses
+Browser errors []

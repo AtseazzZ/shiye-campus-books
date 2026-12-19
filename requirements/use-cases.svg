@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 630" width="1080" height="630" font-family="Microsoft YaHei, sans-serif" fill="#193f35">
+<rect width="1080" height="630" fill="white"/>
+<rect x="232" y="42" width="616" height="528" fill="#fbfdfa" stroke="#44735e" stroke-width="2"/>
+<text x="540" y="92" font-weight="700" font-size="26" text-anchor="middle">校园二手书交易平台</text>
+<g stroke="#335546" stroke-width="2"><path d="M130 295L360 170 M950 295L720 280 M950 295L720 390 M950 295L720 500"/></g>
+<g transform="translate(130 295)" stroke="#1b4f40" stroke-width="4" stroke-linecap="round" fill="white">
+ <circle cy="-58" r="20"/><path d="M0-38V27M-40-12H40M-34 71L0 27L34 71" fill="none"/></g>
+ <text x="130" y="412" font-size="24" text-anchor="middle" font-weight="700">卖家</text>
+<g transform="translate(950 295)" stroke="#1b4f40" stroke-width="4" stroke-linecap="round" fill="white">
+ <circle cy="-58" r="20"/><path d="M0-38V27M-40-12H40M-34 71L0 27L34 71" fill="none"/></g>
+ <text x="950" y="412" font-size="24" text-anchor="middle" font-weight="700">买家</text>
+<ellipse cx="540" cy="170" rx="180" ry="42" fill="#edf6ef" stroke="#44735e" stroke-width="2"/>
+ <text x="540" y="178" text-anchor="middle" font-size="22">UC-01　发布书籍</text>
+<ellipse cx="540" cy="280" rx="180" ry="42" fill="#edf6ef" stroke="#44735e" stroke-width="2"/>
+ <text x="540" y="288" text-anchor="middle" font-size="22">UC-02　检索与查看</text>
+<ellipse cx="540" cy="390" rx="180" ry="42" fill="#edf6ef" stroke="#44735e" stroke-width="2"/>
+ <text x="540" y="398" text-anchor="middle" font-size="22">UC-03　下单</text>
+<ellipse cx="540" cy="500" rx="180" ry="42" fill="#edf6ef" stroke="#44735e" stroke-width="2"/>
+ <text x="540" y="508" text-anchor="middle" font-size="22">UC-04　取消订单</text>
+<text x="540" y="610" font-size="17" text-anchor="middle" fill="#57766c">v1.0　同一账号可承担两种角色。下单仅表示预留。</text></svg>
